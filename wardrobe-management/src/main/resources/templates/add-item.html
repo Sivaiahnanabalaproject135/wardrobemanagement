@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Add Wardrobe Item</title>
+</head>
+<body>
+
+<h2>Add New Wardrobe Item</h2>
+
+<form th:action="@{/save}" th:object="${item}" method="post">
+    Item Name: <input type="text" th:field="*{itemName}" required><br><br>
+    Category: <input type="text" th:field="*{category}" required><br><br>
+    Size: <input type="text" th:field="*{size}" required><br><br>
+    Color: <input type="text" th:field="*{color}" required><br><br>
+
+    <button type="submit">Save</button>
+    <a href="/">Cancel</a>
+</form>
+
+</body>
+</html>

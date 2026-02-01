@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Iron Lady – Wardrobe Management</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+      <style>
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+th {
+    background-color: #f2f2f2;
+}
+</style>
+</head>
+<body>
+
+<h2>👗 Iron Lady – Wardrobe Management</h2>
+
+<a th:href="@{/add}">+ Add New Item</a>
+<br><br>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Item Name</th>
+            <th>Category</th>
+            <th>Size</th>
+            <th>Color</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <!-- 👇 LOOP STARTS HERE -->
+        <tr th:each="item : ${items}">
+            <td th:text="${item.id}"></td>
+            <td th:text="${item.itemName}"></td>
+            <td th:text="${item.category}"></td>
+            <td th:text="${item.size}"></td>
+            <td th:text="${item.color}"></td>
+
+            <!-- 👇 ADD YOUR CODE HERE -->
+            <td>
+                <a th:href="@{/edit/{id}(id=${item.id})}">Edit</a> |
+                <a th:href="@{/delete/{id}(id=${item.id})}"
+                   onclick="return confirm('Are you sure you want to delete?')">
+                    Delete
+                </a>
+            </td>
+        </tr>
+        <!-- 👆 LOOP ENDS HERE -->
+    </tbody>
+</table>
+
+</body>
+</html>

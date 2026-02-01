@@ -1,0 +1,103 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page Background */
+body {
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Header */
+.header {
+    background: #111827;
+    color: #ffffff;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 24px;
+}
+
+/* Add Button */
+.add-btn {
+    background: #3b82f6;
+    color: white;
+    padding: 10px 16px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.add-btn:hover {
+    background: #2563eb;
+}
+
+/* Main Container */
+.container {
+    padding: 30px 40px;
+}
+
+/* Table */
+.wardrobe-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.wardrobe-table thead {
+    background: #1f2937;
+    color: #ffffff;
+}
+
+.wardrobe-table th,
+.wardrobe-table td {
+    padding: 14px 16px;
+    text-align: left;
+}
+
+.wardrobe-table tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.wardrobe-table tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+/* Action Buttons */
+.btn {
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    margin-right: 6px;
+}
+
+.btn.edit {
+    background: #10b981;
+    color: white;
+}
+
+.btn.delete {
+    background: #ef4444;
+    color: white;
+}
+
+.btn.edit:hover {
+    background: #059669;
+}
+
+.btn.delete:hover {
+    background: #dc2626;
+}
